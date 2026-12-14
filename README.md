@@ -5,7 +5,7 @@
 [![Wakatime](https://wakatime.com/badge/user/86dab614-3d73-414f-ac95-9d23f118db89.svg)](https://wakatime.com/@deress)&nbsp;
 [![GitHub: deress](https://img.shields.io/github/followers/deress?label=follow&style=social)](https://github.com/deress)&nbsp;
 
-#### 🌱 I’m a **Software Engineer | Mobile Developer - Android**
+#### 🌱 I’m a **Software Engineer | Mobile Developer - Android**. Currently active on internal Bitbucket repositories for enterprise projects—hence the quiet public GitHub graph.
 
 #### 🏡 Welcome to my [Codepark](https://deress.github.io/personal-portfolio)!
 
