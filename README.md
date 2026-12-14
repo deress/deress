@@ -5,7 +5,7 @@
 [![Wakatime](https://wakatime.com/badge/user/86dab614-3d73-414f-ac95-9d23f118db89.svg)](https://wakatime.com/@deress)&nbsp;
 [![GitHub: deress](https://img.shields.io/github/followers/deress?label=follow&style=social)](https://github.com/deress)&nbsp;
 
-#### 🌱 I’m currently learning **Mobile Developer - Android | Front End Web Developer**
+#### 🌱 I’m a **Software Engineer | Mobile Developer - Android **
 
 #### 🏡 Welcome to my [Codepark](https://deress.github.io/personal-portfolio)!
 
